@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-label="Exemple audio">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#140b07"/>
+      <stop offset="1" stop-color="#0f0705"/>
+    </linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d6a63a"/>
+      <stop offset="0.55" stop-color="#b53a2b"/>
+      <stop offset="1" stop-color="#8a4c2a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <g transform="translate(140 180)">
+    <rect x="0" y="0" width="920" height="540" rx="34" fill="rgba(255,255,255,.03)" stroke="rgba(255,255,255,.12)"/>
+    <g transform="translate(110 120)">
+      <circle cx="120" cy="150" r="90" fill="url(#g)" opacity=".92"/>
+      <path d="M85 160h40l50 42v-168l-50 42H85z" fill="rgba(0,0,0,.25)"/>
+      <path d="M220 105c32 25 32 66 0 90" fill="none" stroke="rgba(255,255,255,.46)" stroke-width="10" stroke-linecap="round"/>
+      <path d="M265 70c58 52 58 138 0 190" fill="none" stroke="rgba(255,255,255,.22)" stroke-width="10" stroke-linecap="round"/>
+      <text x="260" y="152" font-family="ui-sans-serif, system-ui, Segoe UI, Arial" font-size="34" fill="rgba(255,255,255,.86)" font-weight="900">
+        Audio — Ajoutez votre fichier .mp3
+      </text>
+      <text x="260" y="196" font-family="ui-sans-serif, system-ui, Segoe UI, Arial" font-size="20" fill="rgba(214,166,58,.9)" font-weight="800" letter-spacing=".10em">
+        assets/media/ + mise à jour de data/gallery.json
+      </text>
+    </g>
+  </g>
+</svg>
+
+

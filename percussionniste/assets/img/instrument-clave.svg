@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="280" viewBox="0 0 400 280" role="img" aria-label="Claves">
+  <defs>
+    <linearGradient id="gc" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d6a63a"/>
+      <stop offset="0.5" stop-color="#b53a2b"/>
+      <stop offset="1" stop-color="#8a4c2a"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="280" rx="24" fill="#120806"/>
+  <rect x="46" y="96" width="308" height="26" rx="13" fill="url(#gc)"/>
+  <rect x="46" y="158" width="308" height="26" rx="13" fill="url(#gc)" opacity=".85"/>
+  <circle cx="96" cy="109" r="4" fill="rgba(0,0,0,.4)"/>
+  <circle cx="96" cy="171" r="4" fill="rgba(0,0,0,.4)"/>
+</svg>
+
+

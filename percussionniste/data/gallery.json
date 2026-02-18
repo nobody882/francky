@@ -1,0 +1,64 @@
+{
+  "items": [
+    {
+      "id": "photo-01",
+      "type": "image",
+      "category": "concerts",
+      "title": "Scène — percussion et lumière",
+      "description": "Photo prise pendant une performance, avec les percussions au centre.",
+      "thumb": "assets/img/photos/WhatsApp Image 2026-02-17 at 13.08.28.jpeg",
+      "src": "assets/img/photos/WhatsApp Image 2026-02-17 at 13.08.28.jpeg",
+      "alt": "Percussions sur scène."
+    },
+    {
+      "id": "photo-02",
+      "type": "image",
+      "category": "concerts",
+      "title": "Jeu en situation",
+      "description": "Moment de jeu en pleine action.",
+      "thumb": "assets/img/photos/WhatsApp Image 2026-02-17 at 13.13.59.jpeg",
+      "src": "assets/img/photos/WhatsApp Image 2026-02-17 at 13.13.59.jpeg",
+      "alt": "SONEEKPON Francky Maurice jouant des percussions."
+    },
+    {
+      "id": "photo-03",
+      "type": "image",
+      "category": "tradition",
+      "title": "Instrument en gros plan",
+      "description": "Détail de l’instrument, peaux et bois mis en valeur.",
+      "thumb": "assets/img/photos/WhatsApp Image 2026-02-17 at 13.14.02.jpeg",
+      "src": "assets/img/photos/WhatsApp Image 2026-02-17 at 13.14.02.jpeg",
+      "alt": "Gros plan sur un instrument de percussion."
+    },
+    {
+      "id": "photo-04",
+      "type": "image",
+      "category": "concerts",
+      "title": "Public et partage",
+      "description": "Image illustrant le lien avec le public lors d’une animation.",
+      "thumb": "assets/img/photos/WhatsApp Image 2026-02-17 at 13.14.11.jpeg",
+      "src": "assets/img/photos/WhatsApp Image 2026-02-17 at 13.14.11.jpeg",
+      "alt": "Animation musicale."
+    },
+    {
+      "id": "photo-05",
+      "type": "image",
+      "category": "tradition",
+      "title": "Gestes et textures",
+      "description": "Photo qui met en valeur les mains, le geste de jeu et la texture de l’instrument.",
+      "thumb": "assets/img/photos/WhatsApp Image 2026-02-17 at 13.14.12.jpeg",
+      "src": "assets/img/photos/WhatsApp Image 2026-02-17 at 13.14.12.jpeg",
+      "alt": "Mains jouant sur un instrument."
+    },
+    {
+      "id": "video-01",
+      "type": "video",
+      "category": "videos",
+      "title": "Extrait vidéo — performance",
+      "description": "Courte vidéo montrant une performance.",
+      "src": "assets/img/photos/WhatsApp Video 2026-02-17 at 13.14.17.mp4"
+    }
+  ]
+}
+
+

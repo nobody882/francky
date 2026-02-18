@@ -1,0 +1,42 @@
+{
+  "items": [
+    {
+      "id": "2026-01-10-evenement",
+      "type": "evenement",
+      "date": "2026-01-10",
+      "title": "Concert culturel — Soirée des rythmes",
+      "text": "Exemple d’actualité. Vous pouvez éditer ce fichier pour publier vos activités.",
+      "highlight": true
+    },
+    {
+      "id": "2025-11-22-conference",
+      "type": "conference",
+      "date": "2025-11-22",
+      "title": "Conférence — Le rôle social du rythme",
+      "text": "Présentation de l’histoire, des symboles, et de la place du rythme dans la communauté."
+    },
+    {
+      "id": "2025-10-05-atelier",
+      "type": "atelier",
+      "date": "2025-10-05",
+      "title": "Atelier — Initiation au rythme",
+      "text": "Atelier participatif : écoute, coordination, découverte des rythmes."
+    },
+    {
+      "id": "2025-09-01-temoignage",
+      "type": "temoignage",
+      "date": "2025-09-01",
+      "title": "Témoignage",
+      "text": "« Une expérience puissante, authentique et accessible à tous. »"
+    },
+    {
+      "id": "2025-08-12-annonce",
+      "type": "annonce",
+      "date": "2025-08-12",
+      "title": "Annonce culturelle",
+      "text": "Disponibilités : sur demande. Écrivez‑moi pour proposer une date et préciser le lieu."
+    }
+  ]
+}
+
+

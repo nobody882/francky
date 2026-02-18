@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="860" viewBox="0 0 1200 860" role="img" aria-label="Contact et motifs traditionnels">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#140b07"/>
+      <stop offset="1" stop-color="#0f0705"/>
+    </linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d6a63a"/>
+      <stop offset="0.6" stop-color="#b53a2b"/>
+      <stop offset="1" stop-color="#8a4c2a"/>
+    </linearGradient>
+    <pattern id="m" width="56" height="56" patternUnits="userSpaceOnUse">
+      <path d="M0 28h56M28 0v56" stroke="rgba(255,255,255,.08)" stroke-width="2"/>
+      <circle cx="28" cy="28" r="10" fill="rgba(181,58,43,.16)"/>
+      <path d="M0 0l56 56M56 0L0 56" stroke="rgba(0,0,0,.18)" stroke-width="2"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="860" fill="url(#bg)"/>
+  <rect width="1200" height="860" fill="url(#m)" opacity=".6"/>
+
+  <g transform="translate(170 110)">
+    <rect x="0" y="0" width="860" height="640" rx="34" fill="rgba(255,255,255,.03)" stroke="rgba(255,255,255,.12)"/>
+
+    <!-- Speech bubble -->
+    <g transform="translate(120 160)">
+      <path d="M120 0h460c66 0 120 54 120 120v190c0 66-54 120-120 120H310l-120 90v-90H120C54 430 0 376 0 310V120C0 54 54 0 120 0z"
+        fill="rgba(255,255,255,.04)" stroke="rgba(255,255,255,.14)" stroke-width="3"/>
+      <path d="M110 120h480" stroke="rgba(214,166,58,.7)" stroke-width="8" stroke-linecap="round"/>
+      <path d="M110 190h380" stroke="rgba(181,58,43,.7)" stroke-width="8" stroke-linecap="round"/>
+      <path d="M110 260h420" stroke="rgba(138,76,42,.7)" stroke-width="8" stroke-linecap="round"/>
+      <circle cx="590" cy="335" r="28" fill="url(#g)" opacity=".9"/>
+    </g>
+
+    <g opacity=".9">
+      <text x="80" y="90" font-family="ui-sans-serif, system-ui, Segoe UI, Arial" font-size="36" fill="rgba(255,255,255,.86)" font-weight="900">
+        Contact
+      </text>
+      <text x="80" y="132" font-family="ui-sans-serif, system-ui, Segoe UI, Arial" font-size="20" fill="rgba(214,166,58,.9)" font-weight="800" letter-spacing=".14em">
+        WHATSAPP · EMAIL · TÉLÉPHONE
+      </text>
+    </g>
+  </g>
+</svg>
+
+

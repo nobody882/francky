@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="860" viewBox="0 0 1200 860" role="img" aria-label="Musicien jouant des percussions">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1a0f0a"/>
+      <stop offset="0.55" stop-color="#130a06"/>
+      <stop offset="1" stop-color="#0f0705"/>
+    </linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d6a63a"/>
+      <stop offset="0.55" stop-color="#b53a2b"/>
+      <stop offset="1" stop-color="#8a4c2a"/>
+    </linearGradient>
+    <pattern id="motif" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M0 21h42M21 0v42" stroke="rgba(255,255,255,.08)" stroke-width="2"/>
+      <circle cx="21" cy="21" r="6" fill="rgba(214,166,58,.18)"/>
+      <path d="M0 0L42 42M42 0L0 42" stroke="rgba(0,0,0,.18)" stroke-width="2"/>
+    </pattern>
+    <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="20" stdDeviation="18" flood-color="rgba(0,0,0,.55)"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="860" fill="url(#bg)"/>
+  <rect width="1200" height="860" fill="url(#motif)" opacity=".55"/>
+
+  <circle cx="260" cy="170" r="170" fill="rgba(214,166,58,.14)"/>
+  <circle cx="1020" cy="140" r="210" fill="rgba(181,58,43,.12)"/>
+  <circle cx="930" cy="760" r="250" fill="rgba(138,76,42,.12)"/>
+
+  <!-- Silhouette -->
+  <g filter="url(#shadow)">
+    <!-- Drum -->
+    <ellipse cx="640" cy="560" rx="170" ry="58" fill="rgba(0,0,0,.28)"/>
+    <path d="M470 560c0 120 70 200 170 200s170-80 170-200" fill="rgba(255,255,255,.03)" stroke="rgba(255,255,255,.14)" stroke-width="3"/>
+    <ellipse cx="640" cy="560" rx="170" ry="58" fill="url(#g)" opacity=".92" stroke="rgba(255,255,255,.20)" stroke-width="3"/>
+    <ellipse cx="640" cy="560" rx="110" ry="34" fill="rgba(0,0,0,.16)"/>
+
+    <!-- Body -->
+    <path d="M610 240c-60 28-86 82-82 142 4 66 42 104 66 130 20 22 28 42 26 72-2 34 22 60 60 60 38 0 66-30 64-70-2-30 6-52 26-74 28-32 60-70 60-124 0-70-38-126-120-136-36-4-64-2-100 0z" fill="rgba(255,255,255,.05)" stroke="rgba(255,255,255,.12)" stroke-width="3"/>
+
+    <!-- Head -->
+    <circle cx="660" cy="200" r="62" fill="rgba(255,255,255,.06)" stroke="rgba(255,255,255,.12)" stroke-width="3"/>
+    <path d="M625 200c28 12 56 12 84 0" stroke="rgba(214,166,58,.75)" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- Arms -->
+    <path d="M560 360c-70 20-120 80-150 150" stroke="rgba(255,255,255,.16)" stroke-width="14" stroke-linecap="round"/>
+    <path d="M760 360c78 26 126 86 156 154" stroke="rgba(255,255,255,.16)" stroke-width="14" stroke-linecap="round"/>
+
+    <!-- Sticks -->
+    <path d="M398 526l72-88" stroke="rgba(214,166,58,.85)" stroke-width="8" stroke-linecap="round"/>
+    <path d="M900 534l-70-92" stroke="rgba(214,166,58,.85)" stroke-width="8" stroke-linecap="round"/>
+  </g>
+
+  <!-- Title hint -->
+  <g opacity=".9">
+    <rect x="80" y="720" width="520" height="90" rx="22" fill="rgba(0,0,0,.26)" stroke="rgba(255,255,255,.12)"/>
+    <text x="110" y="770" font-family="ui-sans-serif, system-ui, Segoe UI, Arial" font-size="30" fill="rgba(255,255,255,.86)" font-weight="800">
+      Identité · Rythmes · Transmission
+    </text>
+  </g>
+</svg>
+
+

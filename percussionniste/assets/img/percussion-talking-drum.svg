@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-label="Tambour parlant (illustration)">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1a0f0a"/>
+      <stop offset="0.55" stop-color="#130a06"/>
+      <stop offset="1" stop-color="#0f0705"/>
+    </linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d6a63a"/>
+      <stop offset="0.55" stop-color="#b53a2b"/>
+      <stop offset="1" stop-color="#8a4c2a"/>
+    </linearGradient>
+    <pattern id="zig" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M0 14h28" stroke="rgba(255,255,255,.10)" stroke-width="2"/>
+      <path d="M0 0l14 14L0 28" fill="none" stroke="rgba(0,0,0,.20)" stroke-width="2"/>
+      <path d="M28 0L14 14l14 14" fill="none" stroke="rgba(0,0,0,.20)" stroke-width="2"/>
+      <circle cx="14" cy="14" r="3.5" fill="rgba(181,58,43,.18)"/>
+    </pattern>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="20" stdDeviation="18" flood-color="rgba(0,0,0,.55)"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <circle cx="250" cy="210" r="220" fill="rgba(214,166,58,.12)"/>
+  <circle cx="980" cy="200" r="260" fill="rgba(181,58,43,.10)"/>
+  <circle cx="930" cy="850" r="260" fill="rgba(138,76,42,.10)"/>
+
+  <g filter="url(#shadow)" transform="translate(460 120)">
+    <ellipse cx="140" cy="130" rx="150" ry="54" fill="rgba(255,255,255,.06)" stroke="rgba(255,255,255,.18)" stroke-width="3"/>
+    <ellipse cx="140" cy="130" rx="110" ry="40" fill="rgba(0,0,0,.12)"/>
+
+    <ellipse cx="140" cy="700" rx="150" ry="54" fill="rgba(255,255,255,.05)" stroke="rgba(255,255,255,.16)" stroke-width="3"/>
+    <ellipse cx="140" cy="700" rx="110" ry="40" fill="rgba(0,0,0,.12)"/>
+
+    <path d="M30 160c36 96 46 170 46 250 0 78-10 152-46 250 0 22 44 42 110 42s110-20 110-42c-36-98-46-172-46-250 0-80 10-154 46-250 0-22-44-42-110-42S30 138 30 160z"
+      fill="rgba(255,255,255,.03)" stroke="rgba(255,255,255,.14)" stroke-width="3"/>
+
+    <path d="M44 168c34 92 44 164 44 242 0 76-10 150-44 242 0 16 38 30 96 30s96-14 96-30c-34-92-44-166-44-242 0-78 10-150 44-242 0-16-38-30-96-30s-96 14-96 30z"
+      fill="url(#g)" opacity=".88"/>
+
+    <g opacity=".80" stroke-linecap="round">
+      <path d="M20 160L62 700" stroke="rgba(255,255,255,.20)" stroke-width="4"/>
+      <path d="M50 150L92 708" stroke="rgba(255,255,255,.18)" stroke-width="4"/>
+      <path d="M80 144L122 712" stroke="rgba(255,255,255,.16)" stroke-width="4"/>
+      <path d="M110 140L152 714" stroke="rgba(255,255,255,.16)" stroke-width="4"/>
+      <path d="M140 140L182 714" stroke="rgba(255,255,255,.16)" stroke-width="4"/>
+      <path d="M170 144L212 712" stroke="rgba(255,255,255,.16)" stroke-width="4"/>
+      <path d="M200 150L242 708" stroke="rgba(255,255,255,.18)" stroke-width="4"/>
+      <path d="M230 160L272 700" stroke="rgba(255,255,255,.20)" stroke-width="4"/>
+    </g>
+
+    <path d="M58 392h164v110H58z" fill="url(#zig)" opacity=".95" stroke="rgba(255,255,255,.10)"/>
+
+    <path d="M300 300l140-70" stroke="rgba(214,166,58,.85)" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="446" cy="228" r="10" fill="rgba(255,255,255,.24)"/>
+  </g>
+</svg>
+
+

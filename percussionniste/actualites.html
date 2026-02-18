@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Actualités et activités de SONEEKPON Francky Maurice : événements, ateliers, conférences et témoignages." />
+    <title>Actualités — SONEEKPON Francky Maurice</title>
+    <link rel="stylesheet" href="assets/css/styles.css?v=2" />
+    <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+    <meta name="theme-color" content="#130a06" />
+  </head>
+  <body>
+    <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html" aria-label="Accueil">
+          <img class="brand-mark" src="assets/img/logo.svg" alt="" width="44" height="44" />
+          <span class="brand-text">
+            <span class="brand-title">SONEEKPON Francky Maurice</span>
+            <span class="brand-subtitle">Percussionniste · Conférencier artistique</span>
+          </span>
+        </a>
+
+        <nav class="nav" aria-label="Navigation principale">
+          <button class="nav-toggle" type="button" data-nav-toggle aria-controls="menu" aria-expanded="false">
+            Menu
+          </button>
+          <ul id="menu" class="nav-list" data-nav-list>
+            <li><a class="nav-link" href="index.html">Accueil</a></li>
+            <li><a class="nav-link" href="biographie.html">Biographie</a></li>
+            <li><a class="nav-link" href="galerie.html">Galerie</a></li>
+            <li><a class="nav-link is-active" href="actualites.html">Actualités</a></li>
+            <li><a class="nav-link nav-cta" href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenu" class="page">
+      <section class="page-hero section">
+        <div class="container">
+          <p class="eyebrow">Actualités / Activités</p>
+          <h1>Événements et moments récents</h1>
+          <p class="lead">
+            Cette page rassemble les concerts, conférences, ateliers, annonces et témoignages liés à mes activités de percussionniste.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="toolbar">
+            <div class="filters" role="group" aria-label="Filtrer les activités">
+              <button class="chip is-active" type="button" data-activities-filter="all">Tout</button>
+              <button class="chip" type="button" data-activities-filter="evenement">Événements</button>
+              <button class="chip" type="button" data-activities-filter="atelier">Ateliers</button>
+              <button class="chip" type="button" data-activities-filter="conference">Conférences</button>
+              <button class="chip" type="button" data-activities-filter="temoignage">Témoignages</button>
+              <button class="chip" type="button" data-activities-filter="annonce">Annonces</button>
+            </div>
+            <div class="toolbar-right">
+              <label class="search">
+                <span class="sr-only">Rechercher</span>
+                <input type="search" placeholder="Rechercher…" autocomplete="off" data-activities-search />
+              </label>
+            </div>
+          </div>
+
+          <div class="notice" role="status" aria-live="polite">
+            <span data-activities-count>—</span>
+          </div>
+
+          <div class="stack" data-activities-list>
+            <article class="activity skeleton-activity"></article>
+            <article class="activity skeleton-activity"></article>
+            <article class="activity skeleton-activity"></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt">
+        <div class="container">
+          <div class="callout">
+            <p>
+              Vous organisez un événement ? <strong>Écrivez‑moi</strong>.
+            </p>
+            <div class="callout-actions">
+              <a class="btn btn-primary" href="contact.html">Contact</a>
+              <a class="btn btn-ghost" href="galerie.html">Voir la galerie</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <div class="footer-brand">
+            <img src="assets/img/logo.svg" alt="" width="40" height="40" />
+            <div>
+              <p class="footer-title">SONEEKPON Francky Maurice</p>
+              <p class="footer-subtitle">Percussionniste · Conférencier artistique</p>
+            </div>
+          </div>
+          <p class="muted">© <span data-year></span> — Tous droits réservés.</p>
+        </div>
+        <div>
+          <p class="footer-heading">Pages</p>
+          <ul class="footer-links">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="biographie.html">Biographie</a></li>
+            <li><a href="galerie.html">Galerie</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-heading">Contact</p>
+          <ul class="footer-links">
+            <li><a href="tel:+0000000000">+00 00 00 00 00</a></li>
+            <li><a href="mailto:contact@exemple.com">contact@exemple.com</a></li>
+            <li><a href="contact.html#whatsapp">WhatsApp</a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+
+    <script src="assets/js/site-config.js" defer></script>
+    <script src="assets/js/main.js" defer></script>
+  </body>
+</html>
+
